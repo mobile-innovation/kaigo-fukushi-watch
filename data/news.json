@@ -1,19 +1,19 @@
 {
-  "updatedAt": "2026-12-27T13:02:52.639Z",
+  "updatedAt": "2026-12-27T22:09:01.358Z",
   "articles": [
+    {
+      "d": "12/28",
+      "c": "人材",
+      "t": "「訪問看護、居宅介護支援等の処遇改善加算」も他サービスと同様に拡充、27年8月から介護施設の基準費用額引き上げ―社保審・介護給付費分科会 - GemMed",
+      "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
+      "u": "https://news.google.com/rss/articles/CBMiSEFVX3lxTE1rTE5yMjk1WlhoNDU1ZENVM3czaVZlMWpjTWFvTmY4TklQRGtwSTNLcmlZZVg5djVCZkg2RFFOZERNSjlCNUJzeg?oc=5"
+    },
     {
       "d": "12/27",
       "c": "地域",
       "t": "中山間地域の訪問介護が苦境、現場に恩恵は届くのか 「人件費だけで赤字の状況」 - 中日新聞Web",
       "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
       "u": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ab3BkbklYSWVsQnduLTU2NUhhNlE4TTFMdjRnY1l0U3ZBZVBfS3VDQzk3MVdYUUFaVE1hVE9OZk8tNVhXaEZ5a2RJRXp4MHNSNnVEMg?oc=5"
-    },
-    {
-      "d": "12/26",
-      "c": "人材",
-      "t": "震災で深刻な介護人材不足 いまだ震災前の6割程度 石川 - NHKニュース",
-      "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
-      "u": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5QeHlvTjZtZFZnTzFXdnFJMDA3ZXhuOGlvWFFDNHROdVFmWm9jTWJRUXZOZDdXRHBJdjNjeEg3OEZfMGZZVmcxNUFPaEFrV3hQS29UOFFqc1ZkZzdpVThj?oc=5"
     },
     {
       "d": "12/26",
@@ -32,16 +32,16 @@
     {
       "d": "12/25",
       "c": "制度",
-      "t": "地方創生伴走支援制度（地域未来戦略伴走支援制度）～地域福祉の持続可能性について～ - 精華町",
+      "t": "介護サービス情報の公表 - 兵庫県",
       "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
-      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vTV9LeTN2Z3AxTUlwd1Nmd2ZBVldHYW94SzF6M0w4cHlPcEJuRW10QW44ZEt4V0ViLTdJamZoV1JyM1E3WGRjS2ExeE1PaUpvZU1ob0Vna3cxNWZKRDlwUk85T0s0RnFZVzhERnZXZUs?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE5PYWJ3YWgyZW5CNWVsSE51Rmo4c2V3OW85X3hRS2tZUW43bFB6RGYtVGRzaEhVNW90ejN0NWNwcnk5dU9Mb25KcWlKcWlQYWJmalBYc3E3bTVEaFJyMDFwR2ljRQ?oc=5"
     },
     {
       "d": "12/25",
       "c": "制度",
-      "t": "給付金を不正請求 障害福祉サービス事業者を指定取り消し処分 岡山・倉敷市 - KSBニュース",
+      "t": "地方創生伴走支援制度（地域未来戦略伴走支援制度）～地域福祉の持続可能性について～ - 精華町",
       "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
-      "u": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1XN2JGRlh2XzF5ZXVoNUY4Ynh4Z2QwRHRyaDk2VTkxU2JEdGRLMW1leFBPYjdRYjJNVy1wSU1KU2JjcUlzNU9wbEFhenp3OWdG?oc=5"
+      "u": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1vTV9LeTN2Z3AxTUlwd1Nmd2ZBVldHYW94SzF6M0w4cHlPcEJuRW10QW44ZEt4V0ViLTdJamZoV1JyM1E3WGRjS2ExeE1PaUpvZU1ob0Vna3cxNWZKRDlwUk85T0s0RnFZVzhERnZXZUs?oc=5"
     },
     {
       "d": "12/25",
@@ -105,13 +105,6 @@
       "t": "業務改善の進め方を学ぶ公開見学会(介護テクノロジー導入・活用事業所)の開催 - 千葉県公式ホームページ",
       "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
       "u": "https://news.google.com/rss/articles/CBMickFVX3lxTE5jUWZIUlJjREM1dXRCcldiYmJ1UWZzcFB6Sk5aVTQ3UnFxLWpVdXBxLVJNVnFjbkVkcl94WHBCdDFzbTB0U1IxLXc5NE1wQXdLTFg5c0hrRHJkNXdHM1BWTU9YSmtIdFdaaVV2QmZQUnI1QQ?oc=5"
-    },
-    {
-      "d": "12/01",
-      "c": "地域",
-      "t": "訪問介護「新規ムリ」特養「空床でも未稼働」 人手不足で家族に負担 - 日本経済新聞",
-      "x": "Google ニュースから取得した、福祉・介護に関する最新記事です。",
-      "u": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1UaFpWUHNNRzFCZE5DVGpwdzJuSzY1S3pURUh2V3VTMWJLSW5IWEIzUTd2MHlMQkFxbFM3N2FSbjlQN19PS3ZWOGNsdTJhMzB0Mkc2a1dVd3lJV1FFTHlqWndONG5mVGM0YWw5Rg?oc=5"
     },
     {
       "d": "10/01",
